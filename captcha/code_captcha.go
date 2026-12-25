@@ -4,16 +4,16 @@ import (
 	"context"
 	"crypto/rand"
 	"fmt"
-	"github.com/china-wanxiang-blockchain/nova-cache/cache"
-	"github.com/china-wanxiang-blockchain/nova-common/env"
-	"github.com/china-wanxiang-blockchain/nova-common/errcode"
+	"github.com/wxblockchain/nova-cache/cache"
+	"github.com/wxblockchain/nova-common/env"
+	"github.com/wxblockchain/nova-common/errcode"
 	"io"
 	mrand "math/rand"
 	"strings"
 	"time"
 
-	"github.com/china-wanxiang-blockchain/nova-captcha/captcha/constant"
-	"github.com/china-wanxiang-blockchain/nova-captcha/captcha/model"
+	"github.com/wxblockchain/nova-captcha/captcha/constant"
+	"github.com/wxblockchain/nova-captcha/captcha/model"
 )
 
 type generateNoticeReq struct {

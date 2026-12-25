@@ -1,8 +1,8 @@
 package captcha
 
 import (
-	"github.com/china-wanxiang-blockchain/nova-cache/cache"
-	"github.com/china-wanxiang-blockchain/nova-common/logger"
+	"github.com/wxblockchain/nova-cache/cache"
+	"github.com/wxblockchain/nova-common/logger"
 )
 
 var Default *captchaHolder

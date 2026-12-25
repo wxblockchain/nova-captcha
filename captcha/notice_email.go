@@ -2,12 +2,12 @@ package captcha
 
 import (
 	"context"
-	"github.com/china-wanxiang-blockchain/nova-cache/cache"
-	"github.com/china-wanxiang-blockchain/nova-captcha/captcha/constant"
-	"github.com/china-wanxiang-blockchain/nova-captcha/captcha/model"
-	"github.com/china-wanxiang-blockchain/nova-common/env"
-	"github.com/china-wanxiang-blockchain/nova-common/errcode"
-	"github.com/china-wanxiang-blockchain/nova-common/logger"
+	"github.com/wxblockchain/nova-cache/cache"
+	"github.com/wxblockchain/nova-captcha/captcha/constant"
+	"github.com/wxblockchain/nova-captcha/captcha/model"
+	"github.com/wxblockchain/nova-common/env"
+	"github.com/wxblockchain/nova-common/errcode"
+	"github.com/wxblockchain/nova-common/logger"
 )
 
 type emailCaptcha struct {

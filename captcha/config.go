@@ -3,11 +3,11 @@ package captcha
 import (
 	"context"
 	"embed"
-	"github.com/china-wanxiang-blockchain/nova-cache/cache/ratelimit"
-	"github.com/china-wanxiang-blockchain/nova-captcha/captcha/constant"
-	"github.com/china-wanxiang-blockchain/nova-captcha/captcha/model"
-	"github.com/china-wanxiang-blockchain/nova-common/env"
-	"github.com/china-wanxiang-blockchain/nova-common/errcode"
+	"github.com/wxblockchain/nova-cache/cache/ratelimit"
+	"github.com/wxblockchain/nova-captcha/captcha/constant"
+	"github.com/wxblockchain/nova-captcha/captcha/model"
+	"github.com/wxblockchain/nova-common/env"
+	"github.com/wxblockchain/nova-common/errcode"
 	"github.com/gin-gonic/gin"
 	"time"
 )

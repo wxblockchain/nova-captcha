@@ -7,7 +7,7 @@ import (
 	"math/rand"
 	"strings"
 
-	"github.com/china-wanxiang-blockchain/nova-common/tea"
+	"github.com/wxblockchain/nova-common/tea"
 )
 
 //背景文件

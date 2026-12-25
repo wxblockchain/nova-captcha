@@ -1,15 +1,15 @@
-module github.com/china-wanxiang-blockchain/nova-captcha
+module github.com/wxblockchain/nova-captcha
 
 go 1.24.5
 
 require (
-	github.com/china-wanxiang-blockchain/nova-cache v0.1.0
-	github.com/china-wanxiang-blockchain/nova-common v0.5.0
 	github.com/disintegration/imaging v1.6.2
 	github.com/gin-gonic/gin v1.11.0
 	github.com/golang-jwt/jwt/v5 v5.3.1
 	github.com/google/uuid v1.6.0
 	github.com/mojocn/base64Captcha v1.3.8
+	github.com/wxblockchain/nova-cache v0.2.1
+	github.com/wxblockchain/nova-common v0.6.1
 	golang.org/x/net v0.42.0
 )
 

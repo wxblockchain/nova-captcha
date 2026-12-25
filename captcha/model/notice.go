@@ -1,6 +1,6 @@
 package model
 
-import "github.com/china-wanxiang-blockchain/nova-captcha/captcha/constant"
+import "github.com/wxblockchain/nova-captcha/captcha/constant"
 
 type NoticeReq struct {
 	Target   string           //目标,手机号或者邮箱

@@ -1,6 +1,6 @@
 package model
 
-import "github.com/china-wanxiang-blockchain/nova-captcha/captcha/constant"
+import "github.com/wxblockchain/nova-captcha/captcha/constant"
 
 type CaptchaReq interface {
 	//GetBaseCaptchaReq 查询基础请求

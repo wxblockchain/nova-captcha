@@ -3,11 +3,11 @@ package captcha
 import (
 	"errors"
 	"fmt"
-	"github.com/china-wanxiang-blockchain/nova-cache/cache"
-	"github.com/china-wanxiang-blockchain/nova-cache/cache/ratelimit"
-	"github.com/china-wanxiang-blockchain/nova-captcha/captcha/constant"
-	"github.com/china-wanxiang-blockchain/nova-common/errcode"
-	"github.com/china-wanxiang-blockchain/nova-common/model/resp"
+	"github.com/wxblockchain/nova-cache/cache"
+	"github.com/wxblockchain/nova-cache/cache/ratelimit"
+	"github.com/wxblockchain/nova-captcha/captcha/constant"
+	"github.com/wxblockchain/nova-common/errcode"
+	"github.com/wxblockchain/nova-common/model/resp"
 	"github.com/gin-gonic/gin"
 	"time"
 )

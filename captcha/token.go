@@ -3,7 +3,7 @@ package captcha
 import (
 	"context"
 	"errors"
-	"github.com/china-wanxiang-blockchain/nova-captcha/captcha/constant"
+	"github.com/wxblockchain/nova-captcha/captcha/constant"
 	"github.com/golang-jwt/jwt/v5"
 	"time"
 )
